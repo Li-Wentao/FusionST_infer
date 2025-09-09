@@ -10,7 +10,7 @@ The core functionality of this project is to load a pre-trained FusionST model a
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/Li-Wentao/FusionST_infer.git
     cd FusionST_infer
     ```
 
